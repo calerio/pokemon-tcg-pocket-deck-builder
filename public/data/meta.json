@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-05T23:08:13.758Z",
+  "generatedAt": "2026-12-07T19:34:40.567Z",
   "counts": {
     "sets": 27,
     "entities": 2478,
@@ -12,8 +12,8 @@
       "name": "flibustier/pokemon-tcg-pocket-database",
       "url": "https://github.com/flibustier/pokemon-tcg-pocket-database",
       "licence": "MIT",
-      "version": "2.13.1",
-      "sha256": "d4c2be3f9b474df68795eebc62974e8881b35c0ad8d614e9d82ed3ec6f1a73b5",
+      "version": "2.14.0",
+      "sha256": "0b270df4fa24bd5d3801d5af266fb90a2a0972eac636222c409443ba98f0749a",
       "note": "identity, entity IDs, sets, packs, rarities"
     },
     {
